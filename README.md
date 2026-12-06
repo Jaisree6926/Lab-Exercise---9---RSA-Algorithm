@@ -5,7 +5,7 @@ AIM
 To implement RSA Encryption Algorithm in Cryptography using Python.
 
 
-ALGORITHM
+# ALGORITHM
 
 1.Select two prime numbers p and q.
 
@@ -25,7 +25,7 @@ ALGORITHM
 
 9.Display the encrypted and decrypted messages.
 
-PROGRAM
+# PROGRAM
 
 ~~~
 p = 3
@@ -43,7 +43,7 @@ decrypted = pow(cipher, d, n)
 print("Decrypted Message:", decrypted)
 ~~~
 
-OUTPUT
+# OUTPUT
 
 <img width="826" height="430" alt="Screenshot 2026-12-04 183334" src="https://github.com/user-attachments/assets/ac7708d0-281f-4dfc-8a80-607c9cb35e7c" />
 
