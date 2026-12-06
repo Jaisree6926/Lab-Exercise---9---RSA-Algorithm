@@ -48,6 +48,6 @@ print("Decrypted Message:", decrypted)
 <img width="826" height="430" alt="Screenshot 2026-12-04 183334" src="https://github.com/user-attachments/assets/ac7708d0-281f-4dfc-8a80-607c9cb35e7c" />
 
 
-RESULT
+# RESULT
 
 Thus, the RSA Encryption Algorithm was implemented and executed successfully.
